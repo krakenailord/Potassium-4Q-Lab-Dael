@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Website</title>
+
+        <meta charset="UTF-8">
+        <meta name= "author" conenent="Crisnoveem">
+    </head>
+    <body>
+        <form name="checkoutForm" action="checkout.html" onsubmit="return validateForm();">
+            <label for="username">Username:</label>
+            <input type="text" name="username" id="username" required>
+
+            <br><br>
+            
+            <input type="cart" name="mango" id="mango">
+            <label for="mango">Mango : P45/piece</label>
+            <br>
+            <label for="amount_mango">Amount:</label>
+            <input type="number" name="amount_mango" id="amount_mango" required min="0" placeholder="how many do you want?">
+
+            <br><br>
+
+            <input type="cart" name="kiwi" id="kiwi">
+            <label for="kiwi">Kiwi : P45/piece</label>
+            <br>
+            <label for="amount_kiwi">Amount:</label>
+            <input type="number" name="amount_kiwi"id="amount_kiwi" required min="0" placeholder="how many do you want??">
+
+            <br><br>
+
+            <label for="money">Money for Payment</label>
+            <input type="number" name="money" id="money" required>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <script src="index.js"></script>
+    </body>
+<html>
